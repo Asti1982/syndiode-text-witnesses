@@ -1,0 +1,20 @@
+{
+  "private": true,
+  "name": "syndiode-text-witnesses",
+  "version": "1.0.0",
+  "dependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/core": "6.2.4",
+    "@knolo/mcp": "0.2.4"
+  },
+  "license": "Apache-2.0",
+  "description": "Can a verified source still be the wrong witness? A synthetic edition and an exact quotation checker for Knolo.",
+  "scripts": {
+    "test": "node --test benchmark/witness.test.mjs && node trace.mjs check",
+    "demo": "node report.mjs",
+    "rebuild": "node trace.mjs build"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

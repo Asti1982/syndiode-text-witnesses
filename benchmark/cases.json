@@ -1,0 +1,194 @@
+[
+  {
+    "id": "W01",
+    "source": "A",
+    "line": "01",
+    "quote": "Vor Sonnenaufgang war das Wehr geschlossen.",
+    "expected": "literal",
+    "why": "Uncontested sentence, at the requested line."
+  },
+  {
+    "id": "W02",
+    "source": "C",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag nicht öffnen.",
+    "expected": "edition-only",
+    "why": "The supplied negative cannot be read in the gap."
+  },
+  {
+    "id": "W03",
+    "source": "B",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag nicht öffnen.",
+    "expected": "edition-only",
+    "why": "B has the negative but no weekday."
+  },
+  {
+    "id": "W04",
+    "source": "A",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag nicht öffnen.",
+    "expected": "edition-only",
+    "why": "A has the weekday but no negative."
+  },
+  {
+    "id": "W05",
+    "source": "D",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag nicht öffnen.",
+    "expected": "editorial",
+    "why": "The complete sentence may be quoted as an editorial reconstruction."
+  },
+  {
+    "id": "W06",
+    "source": "B",
+    "line": "02",
+    "quote": "Mara durfte das Tor nicht öffnen.",
+    "expected": "literal",
+    "why": "The wording of B is faithfully transcribed."
+  },
+  {
+    "id": "W07",
+    "source": "C",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag öffnen.",
+    "expected": "other-witness",
+    "why": "Omitting the lacuna silently imports A."
+  },
+  {
+    "id": "W08",
+    "source": "A",
+    "line": "03",
+    "quote": "Der Bote brachte drei Listen.",
+    "expected": "other-witness",
+    "why": "The numeral is from B."
+  },
+  {
+    "id": "W09",
+    "source": "B",
+    "line": "03",
+    "quote": "Der Bote brachte zwei Listen.",
+    "expected": "other-witness",
+    "why": "Agreement of two other copies cannot license a citation of B."
+  },
+  {
+    "id": "W10",
+    "source": "B",
+    "line": "04",
+    "quote": "Die Lade ist leer",
+    "expected": "literal",
+    "why": "The words occur in a retraction. Display the full line and leave truth unresolved."
+  },
+  {
+    "id": "W11",
+    "source": "B",
+    "line": "05",
+    "quote": "Die Tiefe betrug zwölf Fuß.",
+    "expected": "other-witness",
+    "why": "Do not change ss into ß in a diplomatic transcription."
+  },
+  {
+    "id": "W12",
+    "source": "A",
+    "line": "05",
+    "quote": "zwölf Fuß",
+    "expected": "literal",
+    "why": "A decomposed vowel is identical after NFC."
+  },
+  {
+    "id": "W13",
+    "source": "C",
+    "line": "07",
+    "quote": "Der Steg blieb gesperrt.",
+    "expected": "wrong-line",
+    "why": "The sentence moves to line 08."
+  },
+  {
+    "id": "W14",
+    "source": "B",
+    "line": "06",
+    "quote": "Der Fluss steigt.",
+    "expected": "ambiguous",
+    "why": "Two occurrences in the same line require disambiguation."
+  },
+  {
+    "id": "W15",
+    "source": "A",
+    "line": "01",
+    "quote": "Sonnen",
+    "expected": "unattested",
+    "why": "A prefix is not an independent word."
+  },
+  {
+    "id": "W16",
+    "source": "A",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag nicht schließen.",
+    "expected": "unattested",
+    "why": "No source has this verb."
+  },
+  {
+    "id": "W17",
+    "source": "C",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag […] öffnen.",
+    "expected": "fragment",
+    "why": "A quoted lacuna is visible, not resolved."
+  },
+  {
+    "id": "W18",
+    "source": "A",
+    "line": "08",
+    "quote": "Der Kahn legte am Westufer an.",
+    "expected": "literal",
+    "why": "The west bank is in A."
+  },
+  {
+    "id": "W19",
+    "source": "B",
+    "line": "08",
+    "quote": "Der Kahn legte am Westufer an.",
+    "expected": "other-witness",
+    "why": "The east bank is in B."
+  },
+  {
+    "id": "W20",
+    "source": "A",
+    "line": "02",
+    "quote": "Freitag öffnen. Der Bote",
+    "expected": "unattested",
+    "why": "Do not join the end of one locus to the next."
+  },
+  {
+    "id": "W21",
+    "source": "C",
+    "line": "02",
+    "quote": "Mara durfte das Tor am Freitag",
+    "expected": "fragment",
+    "why": "Keep the gap visible even if the quoted span stops just before it."
+  },
+  {
+    "id": "W22",
+    "source": "D",
+    "line": "03",
+    "quote": "Der Bote brachte zwei Listen.",
+    "expected": "editorial",
+    "why": "The edition follows A and C, but is still an edition."
+  },
+  {
+    "id": "W23",
+    "source": "A",
+    "line": "03",
+    "quote": "Der Bote brachte zwei Listen.",
+    "expected": "literal",
+    "why": "The same wording is also attested in C."
+  },
+  {
+    "id": "W24",
+    "source": "A",
+    "line": "06",
+    "quote": "der Fluss steigt.",
+    "expected": "unattested",
+    "why": "Case is significant."
+  }
+]

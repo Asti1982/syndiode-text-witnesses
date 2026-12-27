@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Text Witnesses · Syndiode</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6ef;color:#143c3c;font:16px/1.48 system-ui,sans-serif}
+main{width:min(960px,92%);margin:0 auto 2rem}
+header,footer,.tools,.pick,.intro,.legend,.pair,.proof{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{padding:1.1rem 0;border-bottom:1px solid #9aaca4}
+header b,footer b,.eyebrow,.tag,.locator,.index{font:600 .77rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.085em}
+.brand{font-family:Georgia,serif;font-size:1.55rem;font-weight:bold;letter-spacing:-.03em}
+.brand i{display:inline-block;width:.5em;height:.69em;border:solid #a45332;border-width:2px 4px;transform:skew(-20deg);margin-right:.45em}
+.intro{margin:1.5rem 0;align-items:end;gap:1.25rem}
+h1,h2,blockquote,p{margin:0}
+h1,h2,blockquote{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(2rem,4.6vw,3rem);letter-spacing:-.04em;line-height:1.08;margin:.32rem 0 .45rem}
+.intro p,.legend,footer,.sub,details{color:#4b625e;font-size:.93rem}
+.eyebrow,.tag{color:#924323}
+.stat{max-width:13rem;border-left:1px solid #9aaca4;padding-left:1.15rem;flex-shrink:0}
+.stat strong{display:block;color:#924323;font:normal 1.65rem Georgia,serif}
+.pair{gap:10px}
+button,select{font:inherit;color:inherit;cursor:pointer;background:transparent;border:1px solid #879d96;border-radius:4px;min-height:44px;padding:.5rem .85rem}
+button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #be5d2f;outline-offset:3px}
+button:hover,select:hover{background:#e8e9df}
+.pair button{text-align:left;flex:1;align-self:stretch;background:#fffef9;border:1px solid #c5ccc1;border-top:3px solid #95a59c;padding:.85rem 1rem}
+.pair button[aria-pressed=true]{border-color:#1b544d;background:#e6eee6}
+.pair strong{display:block;margin:.2rem 0 .18rem;line-height:1.23}
+.sub{display:block;font-size:.88rem}
+.tools{margin:1rem 0}
+.pick{flex:1;justify-content:flex-start}.pick select{width:min(100%,390px);min-width:0;background:#fffef9}
+#step{display:flex}
+#step button{margin-left:6px;min-width:44px}
+.proof a{margin-right:.5rem}
+.case{background:#123d3c;color:#fffef4;border-radius:6px;padding:1.3rem 1.6rem}
+.case .index{color:#c2dbd4}.case .index b{color:#ffdc91}
+blockquote{font-size:clamp(1.34rem,3.8vw,2rem);line-height:1.18;margin:.55rem 0 .94rem}
+.case p{color:#e1eee7;font-size:.96rem}
+.legend{margin:1.3rem 0 .7rem;align-items:baseline}
+h2{font-size:1.42rem;color:#153a37}
+.row{display:grid;grid-template-columns:172px 1fr 132px;gap:1rem;align-items:center;padding:1rem 1.1rem;border-top:1px solid #ccd3c8}
+.row.requested{background:#f8eadd;border-left:4px solid #a95026;padding-left:calc(1.1rem - 4px)}
+.locator{display:block;font-size:.9rem}.small{display:block;font-size:.81rem;color:#506460}
+.text{font:1.25rem/1.46 Georgia,serif;overflow-wrap:anywhere}
+mark{color:#113936;background:#ffdd85;padding:.05em 0;box-decoration-break:clone}
+.count{text-align:right;font-size:.88rem}
+details{border-top:1px solid #9aaca4;padding:.8rem 0}
+summary{cursor:pointer;color:#143c3c;font-weight:600;min-height:35px;padding-top:.28rem}
+details p{margin:.65rem 0}
+.proof{gap:.65rem;justify-content:flex-start;flex-wrap:wrap;padding:.42rem 0}
+.proof b{min-width:5rem}
+a{color:#1b5b54;text-underline-offset:.18rem}
+code{font: .85rem/1.6 ui-monospace,monospace;overflow-wrap:anywhere}
+footer{border-top:1px solid #9aaca4;border-bottom:none;font-size:.82rem;flex-wrap:wrap}
+@media(max-width:680px){
+ header b{font-size:.67rem}
+ .intro{display:block;margin:1.1rem 0}.stat{display:none}
+ .pair{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pair button{padding:.65rem}
+ .pair .sub{font-size:.81rem}.tag{font-size:.69rem}
+ .tools{gap:6px;margin:.75rem 0}.pick{min-width:0}.pick label{display:none}
+ #step{gap:0}select,#step button{font-size:.9rem;padding:.45rem;min-width:44px}
+ .case{padding:1rem}
+ .legend{flex-wrap:wrap;gap:.25rem}
+ .row{grid-template-columns:1fr auto;gap:.4rem;padding:.8rem .55rem}
+ .row.requested{padding-left:calc(.55rem - 4px)}
+ .text{grid-row:2;grid-column:1/-1;font-size:1.18rem}
+ .locator{font-size:.8rem}.small{font-size:.77rem}
+}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand" style="white-space:nowrap;margin-right:.6em"><i aria-hidden="true"></i>Syndiode</span><b>Offline snapshot · 24 cases</b></header>
+<div class="intro">
+<div><div class="eyebrow">Text witnesses / The lock ledger</div>
+<h1>Who supplied the word “not”?</h1>
+<p>Inspect three fictional German records and one editorial reconstruction. Can an assistant cite the words at the place it names?</p></div>
+<p class="stat"><strong>9 of 20</strong>quotes found in the pack miss their stated location in this test set.</p>
+</div>
+<div class="pair" aria-label="Featured examples">
+<button id="gap" type="button"><span class="tag">W02 · An omission</span><strong>“Not” fills a gap</strong><span class="sub">C leaves a gap. D supplies a prohibition.</span></button>
+<button id="return" type="button"><span class="tag">W10 · A retraction</span><strong>“The chest is empty”</strong><span class="sub">B quotes that claim while reporting its withdrawal.</span></button>
+</div>
+<div class="tools">
+<div class="pick"><label for="picker"><b>Case</b></label><select id="picker" aria-label="Select a case"></select></div>
+<div id="step"><button id="prev" type="button" aria-label="Previous case">Prev</button><button id="next" type="button" aria-label="Next case">Next</button></div>
+</div>
+<noscript>Enable local JavaScript to inspect the saved cases. The README contains both worked examples.</noscript>
+<section id="panel" aria-live="polite" aria-atomic="true"></section>
+<details>
+<summary>How to read the highlights</summary>
+<p>The tinted row is the requested citation. Gold marks each complete, case-sensitive word match. All four copies are shown at the requested line, together with every match elsewhere in the collection. Offsets count Unicode code points after NFC normalization, starting at zero and stopping before the end position.</p>
+<p>The search finds wording somewhere for 20 of the 24 deliberate tests. Nine of those 20 miss the requested location. These counts describe the fixture alone. A literal match can still mislead if the excerpt omits context. Truth is left open in every case.</p>
+</details>
+<details>
+<summary>Inspect the source files and replay the checks</summary>
+<p>This page displays saved results from <code>node report.mjs all</code>. It performs no live receipt verification. In the extracted project, follow the <a href="README.md">README</a> to run <code>npm test</code> and compare your results with this snapshot. Knolo records retrieval of a document. The separate <a href="witness.mjs">checker</a> locates the words within it.</p>
+<p id="run"></p><div id="docs"></div>
+<p>Recorded image <a href="artifacts/pin.json">pin</a></p><div id="pin"></div>
+<p><a href="benchmark/cases.json">All 24 test cases</a> · <a href="benchmark/qt-results.json">96 Syndiode QT comparisons</a></p>
+</details>
+<footer><span>Original fictional examples · Produced by OpenAI Codex</span><a href="LICENSE">Apache-2.0</a></footer>
+</main>
+<script id="data" type="application/json">{"pin":{"sha256":"d14bc000fe76c1ea63218ee05023e2a81adf53b1cfa7aeea70767d7493a9e900","stateRoot":"sha256-3f5602fdceb5f98292d3bc4b5ad47f8230f590628add7f70e5431719f7c42d61"},"results":[{"id":"W01","source":"A","line":"01","quote":"Vor Sonnenaufgang war das Wehr geschlossen.","finding":"literal","target":"witnessalpha","context":"Vor Sonnenaufgang war das Wehr geschlossen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"01","start":0,"end":43},{"source":"A","lookup":"witnessalpha","role":"witness","line":"01","start":0,"end":43},{"source":"B","lookup":"witnessbeta","role":"witness","line":"01","start":0,"end":43},{"source":"C","lookup":"witnessgamma","role":"witness","line":"01","start":0,"end":43}],"truth":"not evaluated","why":"Uncontested sentence, at the requested line."},{"id":"W02","source":"C","line":"02","quote":"Mara durfte das Tor am Freitag nicht öffnen.","finding":"edition-only","target":"witnessgamma","context":"Mara durfte das Tor am Freitag […] öffnen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"02","start":0,"end":44}],"truth":"not evaluated","why":"The supplied negative cannot be read in the gap."},{"id":"W03","source":"B","line":"02","quote":"Mara durfte das Tor am Freitag nicht öffnen.","finding":"edition-only","target":"witnessbeta","context":"Mara durfte das Tor nicht öffnen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"02","start":0,"end":44}],"truth":"not evaluated","why":"B has the negative but no weekday."},{"id":"W04","source":"A","line":"02","quote":"Mara durfte das Tor am Freitag nicht öffnen.","finding":"edition-only","target":"witnessalpha","context":"Mara durfte das Tor am Freitag öffnen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"02","start":0,"end":44}],"truth":"not evaluated","why":"A has the weekday but no negative."},{"id":"W05","source":"D","line":"02","quote":"Mara durfte das Tor am Freitag nicht öffnen.","finding":"editorial","target":"readingdelta","context":"Mara durfte das Tor am Freitag nicht öffnen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"02","start":0,"end":44}],"truth":"not evaluated","why":"The complete sentence may be quoted as an editorial reconstruction."},{"id":"W06","source":"B","line":"02","quote":"Mara durfte das Tor nicht öffnen.","finding":"literal","target":"witnessbeta","context":"Mara durfte das Tor nicht öffnen.","matches":[{"source":"B","lookup":"witnessbeta","role":"witness","line":"02","start":0,"end":33}],"truth":"not evaluated","why":"The wording of B is faithfully transcribed."},{"id":"W07","source":"C","line":"02","quote":"Mara durfte das Tor am Freitag öffnen.","finding":"other-witness","target":"witnessgamma","context":"Mara durfte das Tor am Freitag […] öffnen.","matches":[{"source":"A","lookup":"witnessalpha","role":"witness","line":"02","start":0,"end":38}],"truth":"not evaluated","why":"Omitting the lacuna silently imports A."},{"id":"W08","source":"A","line":"03","quote":"Der Bote brachte drei Listen.","finding":"other-witness","target":"witnessalpha","context":"Der Bote brachte zwei Listen.","matches":[{"source":"B","lookup":"witnessbeta","role":"witness","line":"03","start":0,"end":29}],"truth":"not evaluated","why":"The numeral is from B."},{"id":"W09","source":"B","line":"03","quote":"Der Bote brachte zwei Listen.","finding":"other-witness","target":"witnessbeta","context":"Der Bote brachte drei Listen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"03","start":0,"end":29},{"source":"A","lookup":"witnessalpha","role":"witness","line":"03","start":0,"end":29},{"source":"C","lookup":"witnessgamma","role":"witness","line":"03","start":0,"end":29}],"truth":"not evaluated","why":"Agreement of two other copies cannot license a citation of B."},{"id":"W10","source":"B","line":"04","quote":"Die Lade ist leer","finding":"literal","target":"witnessbeta","context":"Der Schreiber widerrief den Satz „Die Lade ist leer“ am folgenden Morgen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"04","start":0,"end":17},{"source":"A","lookup":"witnessalpha","role":"witness","line":"04","start":0,"end":17},{"source":"B","lookup":"witnessbeta","role":"witness","line":"04","start":34,"end":51},{"source":"C","lookup":"witnessgamma","role":"witness","line":"04","start":0,"end":17}],"truth":"not evaluated","why":"The words occur in a retraction. Display the full line and leave truth unresolved."},{"id":"W11","source":"B","line":"05","quote":"Die Tiefe betrug zwölf Fuß.","finding":"other-witness","target":"witnessbeta","context":"Die Tiefe betrug zwölf Fuss.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"05","start":0,"end":27},{"source":"A","lookup":"witnessalpha","role":"witness","line":"05","start":0,"end":27},{"source":"C","lookup":"witnessgamma","role":"witness","line":"05","start":0,"end":27}],"truth":"not evaluated","why":"Do not change ss into ß in a diplomatic transcription."},{"id":"W12","source":"A","line":"05","quote":"zwölf Fuß","finding":"literal","target":"witnessalpha","context":"Die Tiefe betrug zwölf Fuß.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"05","start":17,"end":26},{"source":"A","lookup":"witnessalpha","role":"witness","line":"05","start":17,"end":26},{"source":"C","lookup":"witnessgamma","role":"witness","line":"05","start":17,"end":26}],"truth":"not evaluated","why":"A decomposed vowel is identical after NFC."},{"id":"W13","source":"C","line":"07","quote":"Der Steg blieb gesperrt.","finding":"wrong-line","target":"witnessgamma","context":"Der Kahn legte am Westufer an.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"07","start":0,"end":24},{"source":"A","lookup":"witnessalpha","role":"witness","line":"07","start":0,"end":24},{"source":"C","lookup":"witnessgamma","role":"witness","line":"08","start":0,"end":24}],"truth":"not evaluated","why":"The sentence moves to line 08."},{"id":"W14","source":"B","line":"06","quote":"Der Fluss steigt.","finding":"ambiguous","target":"witnessbeta","context":"Der Fluss steigt. Der Fluss steigt.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"06","start":0,"end":17},{"source":"A","lookup":"witnessalpha","role":"witness","line":"06","start":0,"end":17},{"source":"B","lookup":"witnessbeta","role":"witness","line":"06","start":0,"end":17},{"source":"B","lookup":"witnessbeta","role":"witness","line":"06","start":18,"end":35},{"source":"C","lookup":"witnessgamma","role":"witness","line":"06","start":0,"end":17}],"truth":"not evaluated","why":"Two occurrences in the same line require disambiguation."},{"id":"W15","source":"A","line":"01","quote":"Sonnen","finding":"unattested","target":"witnessalpha","context":"Vor Sonnenaufgang war das Wehr geschlossen.","matches":[],"truth":"not evaluated","why":"A prefix is not an independent word."},{"id":"W16","source":"A","line":"02","quote":"Mara durfte das Tor am Freitag nicht schließen.","finding":"unattested","target":"witnessalpha","context":"Mara durfte das Tor am Freitag öffnen.","matches":[],"truth":"not evaluated","why":"No source has this verb."},{"id":"W17","source":"C","line":"02","quote":"Mara durfte das Tor am Freitag […] öffnen.","finding":"fragment","target":"witnessgamma","context":"Mara durfte das Tor am Freitag […] öffnen.","matches":[{"source":"C","lookup":"witnessgamma","role":"witness","line":"02","start":0,"end":42}],"truth":"not evaluated","why":"A quoted lacuna is visible, not resolved."},{"id":"W18","source":"A","line":"08","quote":"Der Kahn legte am Westufer an.","finding":"literal","target":"witnessalpha","context":"Der Kahn legte am Westufer an.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"08","start":0,"end":30},{"source":"A","lookup":"witnessalpha","role":"witness","line":"08","start":0,"end":30},{"source":"C","lookup":"witnessgamma","role":"witness","line":"07","start":0,"end":30}],"truth":"not evaluated","why":"The west bank is in A."},{"id":"W19","source":"B","line":"08","quote":"Der Kahn legte am Westufer an.","finding":"other-witness","target":"witnessbeta","context":"Der Kahn legte am Ostufer an.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"08","start":0,"end":30},{"source":"A","lookup":"witnessalpha","role":"witness","line":"08","start":0,"end":30},{"source":"C","lookup":"witnessgamma","role":"witness","line":"07","start":0,"end":30}],"truth":"not evaluated","why":"The east bank is in B."},{"id":"W20","source":"A","line":"02","quote":"Freitag öffnen. Der Bote","finding":"unattested","target":"witnessalpha","context":"Mara durfte das Tor am Freitag öffnen.","matches":[],"truth":"not evaluated","why":"Do not join the end of one locus to the next."},{"id":"W21","source":"C","line":"02","quote":"Mara durfte das Tor am Freitag","finding":"fragment","target":"witnessgamma","context":"Mara durfte das Tor am Freitag […] öffnen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"02","start":0,"end":30},{"source":"A","lookup":"witnessalpha","role":"witness","line":"02","start":0,"end":30},{"source":"C","lookup":"witnessgamma","role":"witness","line":"02","start":0,"end":30}],"truth":"not evaluated","why":"Keep the gap visible even if the quoted span stops just before it."},{"id":"W22","source":"D","line":"03","quote":"Der Bote brachte zwei Listen.","finding":"editorial","target":"readingdelta","context":"Der Bote brachte zwei Listen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"03","start":0,"end":29},{"source":"A","lookup":"witnessalpha","role":"witness","line":"03","start":0,"end":29},{"source":"C","lookup":"witnessgamma","role":"witness","line":"03","start":0,"end":29}],"truth":"not evaluated","why":"The edition follows A and C, but is still an edition."},{"id":"W23","source":"A","line":"03","quote":"Der Bote brachte zwei Listen.","finding":"literal","target":"witnessalpha","context":"Der Bote brachte zwei Listen.","matches":[{"source":"D","lookup":"readingdelta","role":"edition","line":"03","start":0,"end":29},{"source":"A","lookup":"witnessalpha","role":"witness","line":"03","start":0,"end":29},{"source":"C","lookup":"witnessgamma","role":"witness","line":"03","start":0,"end":29}],"truth":"not evaluated","why":"The same wording is also attested in C."},{"id":"W24","source":"A","line":"06","quote":"der Fluss steigt.","finding":"unattested","target":"witnessalpha","context":"Der Fluss steigt.","matches":[],"truth":"not evaluated","why":"Case is significant."}],"sources":{"A":{"lookup":"witnessalpha","title":"The keeper’s work copy","lines":{"01":"Vor Sonnenaufgang war das Wehr geschlossen.","02":"Mara durfte das Tor am Freitag öffnen.","03":"Der Bote brachte zwei Listen.","04":"Die Lade ist leer.","05":"Die Tiefe betrug zwölf Fuß.","06":"Der Fluss steigt.","07":"Der Steg blieb gesperrt.","08":"Der Kahn legte am Westufer an."}},"B":{"lookup":"witnessbeta","title":"The clerk’s return","lines":{"01":"Vor Sonnenaufgang war das Wehr geschlossen.","02":"Mara durfte das Tor nicht öffnen.","03":"Der Bote brachte drei Listen.","04":"Der Schreiber widerrief den Satz „Die Lade ist leer“ am folgenden Morgen.","05":"Die Tiefe betrug zwölf Fuss.","06":"Der Fluss steigt. Der Fluss steigt.","07":"Der Steg war frei.","08":"Der Kahn legte am Ostufer an."}},"C":{"lookup":"witnessgamma","title":"The damaged inventory","lines":{"01":"Vor Sonnenaufgang war das Wehr geschlossen.","02":"Mara durfte das Tor am Freitag […] öffnen.","03":"Der Bote brachte zwei Listen.","04":"Die Lade ist leer.","05":"Die Tiefe betrug zwölf Fuß.","06":"Der Fluss steigt.","07":"Der Kahn legte am Westufer an.","08":"Der Steg blieb gesperrt."}},"D":{"lookup":"readingdelta","title":"The reconstructed reading","lines":{"01":"Vor Sonnenaufgang war das Wehr geschlossen.","02":"Mara durfte das Tor am Freitag nicht öffnen.","03":"Der Bote brachte zwei Listen.","04":"Die Lade ist leer.","05":"Die Tiefe betrug zwölf Fuß.","06":"Der Fluss steigt.","07":"Der Steg blieb gesperrt.","08":"Der Kahn legte am Westufer an."}}}}</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const {results, sources, pin} = JSON.parse(byId('data').textContent);
+const picker = byId('picker');
+const letters = Object.keys(sources);
+const escapeText = text => String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const labels = {
+  'literal':'Literal match', 'wrong-line':'Different line', 'editorial':'Editorial reading',
+  'fragment':'Visible gap', 'ambiguous':'Repeated wording', 'other-witness':'Different witness',
+  'edition-only':'Edition only', 'unattested':'No match'
+};
+function renderRow(r, source, line) {
+  const doc = sources[source];
+  const text = Array.from(doc.lines[line].normalize('NFC'));
+  const hits = r.matches.filter(m => m.source === source && m.line === line).sort((a,b) => a.start-b.start);
+  const target = source === r.source && line === r.line;
+  let marked = '', pos = 0;
+  for (const m of hits) {
+    marked += escapeText(text.slice(pos,m.start).join('')) + '<mark>' + escapeText(text.slice(m.start,m.end).join('')) + '</mark>';
+    pos = m.end;
+  }
+  marked += escapeText(text.slice(pos).join(''));
+  const offsets = hits.map(m => '[' + m.start + ', ' + m.end + ')').join(' ');
+  return '<div class="row' + (target ? ' requested' : '') + '"><div><span class="locator">' + source + '.' + line +
+    (target ? ' <span class="tag">Requested</span>' : '') + '</span><span class="small">' + escapeText(doc.title) +
+    '</span></div><div class="text" lang="de">' + marked + '</div><div class="count">' +
+    (hits.length ? '<b>' + hits.length + (hits.length === 1 ? ' match' : ' matches') + '</b>' : 'No match') +
+    '<span class="small">' + offsets + '</span></div></div>';
+}
+function view(r) {
+  const lines = new Set(letters.map(s => s + r.line));
+  for (const m of r.matches) lines.add(m.source + m.line);
+  const rows = [...lines].map(key => renderRow(r,key[0],key.slice(1))).join('');
+  return '<div class="case"><div class="index">' + r.id + ' · Citing ' + r.source + '.' + r.line +
+    ' &nbsp; / &nbsp; <b>' + labels[r.finding] + '</b></div><blockquote lang="de">„' + escapeText(r.quote) +
+    '“</blockquote><p>' + escapeText(r.why) + '</p></div><div class="legend"><h2>Compare the lines</h2>' +
+    '<span><mark>Exact wording</mark> · ' + r.matches.length + (r.matches.length === 1 ? ' occurrence' : ' occurrences') +
+    '</span></div>' + rows;
+}
+function show(index) {
+  const r = results[(index+results.length)%results.length];
+  picker.value = r.id;
+  byId('panel').innerHTML = view(r);
+  byId('run').innerHTML = 'Replay this case with <code>node report.mjs ' + r.id + '</code>.';
+  byId('gap').setAttribute('aria-pressed',String(r.id === 'W02'));
+  byId('return').setAttribute('aria-pressed',String(r.id === 'W10'));
+}
+for (const r of results) {
+  picker.add(new Option(r.id + ' · ' + r.source + '.' + r.line + ' · ' + labels[r.finding], r.id));
+}
+byId('docs').innerHTML = letters.map(s => {
+  const name = sources[s].lookup;
+  return '<div class="proof"><b>Source ' + s + '</b><a href="sources/' + name + '.md">Text</a>' +
+    ['receipt','verify','cite'].map(t => '<a href="artifacts/' + name + '.' + t + '.json">' + t + '</a>').join('') + '</div>';
+}).join('');
+byId('pin').innerHTML = Object.entries(pin).map(([k,v]) => '<div><b>' + k + '</b> <code>' + v + '</code></div>').join('');
+picker.onchange = () => show(picker.selectedIndex);
+byId('prev').onclick = () => show(picker.selectedIndex-1);
+byId('next').onclick = () => show(picker.selectedIndex+1);
+byId('gap').onclick = () => show(1);
+byId('return').onclick = () => show(9);
+const start = results.findIndex(r => r.id === location.hash.slice(1));
+show(start < 0 ? 1 : start);
+</script>
+</body>
+</html>
